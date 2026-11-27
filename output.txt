@@ -1,0 +1,56 @@
+ALL SUBSCRIPTIONS:
+-----------------------------
+[VIDEO SUBSCRIPTION] Ivi
+Base price: 500
+Video quality: FullHD
+Playback speed: 1.25x
+Total price: 662.5
+Calculated through base pointer: 662.5
+-----------------------------
+[VIDEO SUBSCRIPTION] Netflix
+Base price: 700
+Video quality: HD
+Playback speed: 1x
+Total price: 700
+Calculated through base pointer: 700
+-----------------------------
+[VIDEO SUBSCRIPTION] Kinopoisk
+Base price: 800
+Video quality: 4K
+Playback speed: 1.5x
+Total price: 1125
+Calculated through base pointer: 1125
+-----------------------------
+[MUSIC SUBSCRIPTION] VK Music
+Base price: 250
+Offline mode: enabled
+Family access: disabled
+Total price: 350
+Calculated through base pointer: 350
+-----------------------------
+[MUSIC SUBSCRIPTION] Spotify
+Base price: 400
+Offline mode: disabled
+Family access: disabled
+Total price: 400
+Calculated through base pointer: 400
+-----------------------------
+[MUSIC SUBSCRIPTION] Yandex Music
+Base price: 350
+Offline mode: enabled
+Family access: enabled
+Total price: 650
+Calculated through base pointer: 650
+-----------------------------
+METHODS OF CHILD CLASSES:
+[VIDEO SUBSCRIPTION] Kinopoisk
+Base price: 800
+Video quality: FullHD
+Playback speed: 2x
+Total price: 1000
+-----------------------------
+[MUSIC SUBSCRIPTION] Yandex Music
+Base price: 350
+Offline mode: enabled
+Family access: disabled
+Total price: 450
